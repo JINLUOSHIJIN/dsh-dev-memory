@@ -1,6 +1,6 @@
 {
   "name": "dsh-dev-memory",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Workspace-aware, self-learning development memory for DeepSeek Harness: layered cross-session injection, devmem_* tools, offline auto-learning, reflection, Dreaming consolidation, provenance, correction and tombstone controls, associative links and growth rings.",
   "license": "MIT",
   "author": "JINLUOSHIJIN",
@@ -55,7 +55,7 @@
     }
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4",
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1",
     "node": ">=24"
   },
   "scripts": {

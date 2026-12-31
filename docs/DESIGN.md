@@ -157,3 +157,10 @@ Archive index rebuilds are coalesced (`runRebuild`); a failed read does not mark
 `npm test` runs 46 Node tests (engine 9, archive 14, service 18, routes 3, tools 2) using temporary directories and synthetic fixtures only. Coverage includes layered budgets, ring injection, BM25 scope, lexical scoring, redaction/source filtering, auto-extraction precision, fusion/promotion, candidate confirmation, reflection, correction/tombstone behavior, conflict candidates, Dreaming merge, related links and one-hop recall, ring themes, HTTP route auth/method/JSON checks, and excluded-workspace tool guards.
 
 The panel was additionally exercised with jsdom against real routes (render, filters, edit/confirm, search, rings, Dreaming button, provenance/conflict chips, preview, embedded settings, deep link). Real-browser visual QA remains a manual step for specific themes/viewports.
+
+## 8. DSH version compatibility
+
+- `engines.dsh`: `^0.3.0-rc.4 || ^0.4.0-rc.1`; Node.js `>=24`.
+- Tested on `0.3.0-rc.4` (full test suite + panel smoke) and `0.4.0-rc.1` (isolated install, web boot, client module preload, `/dev-memory/api/*` routes incl. remember/evolve/dream/backfill, and shutdown).
+- The surfaces used remain available in 0.4.0-rc.1: `systemPrompt.section/context`, `tools.register` with raw JSON Schema, `webServer.register` routes, `session/event` `(session, event)`, `ctx.get('sessionQuery')`, client `window.__ModuleLoader__.load` module format, `sidebar.panellist` / `settings.section` slots, `ctx.locale`, `ctx.slots`, `ctx.layout.selectPanel`, and the `--dsw-alias-*` theme tokens.
+- No runtime API migration was required; the compatibility work was the manifest range plus isolated 0.4 verification. Historical upgrade guides from 0.3.0-rc.4 through 0.4.0-alpha.3 were reviewed for affected surfaces.

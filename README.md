@@ -32,25 +32,49 @@ Dev Memory does not dump chat history into the context window. It turns developm
 
 ## Install
 
-Requirements: DSH `0.3.0-rc.4` or compatible 0.3.x, Node.js ≥ 24. No native modules, no build step.
+Requirements: DSH `^0.3.0-rc.4 || ^0.4.0-rc.1` (tested on `0.3.0-rc.4` and `0.4.0-rc.1`), Node.js ≥ 24 (DSH 0.4 requires Node `^24.22.3`). No native modules, no build step.
 
-### From the plugin market
+### DSHM tablet: which install channels actually work
 
-Once the listing is live, open **Plugins → Plugin market**, search **“研发记忆”** or **“Dev Memory”**, and install. The same market is available in the **DSHM tablet app**; open its plugin market, search for the plugin and install it on the connected DSH host.
+DSHM (DSH Mobile) is a WebView/remote client for a DSH **host**. Plugins run on the host, not inside the tablet app: the tablet cannot install a local `.tgz` from its own storage, and there is no separate tablet-only plugin store. Installation happens on the host, triggered either from the connected DSH page on the tablet or from the host terminal.
+
+On **DSH 0.4.0-rc.1**, the following host-side channels are real:
+
+| Channel on the tablet / host | Works now? | How |
+|---|---|---|
+| **Plugins → Add plugin → tarball URL** (recommended, no market review) | Yes | Paste the HTTPS release tarball URL below into **添加插件**. The host downloads and installs it. |
+| **Plugins → Add plugin → Git address** | Yes | Paste `https://github.com/JINLUOSHIJIN/dsh-dev-memory` (or install pinned via CLI `github:JINLUOSHIJIN/dsh-dev-memory#v1.2.0`). |
+| **Plugins → Discover → custom index** (DSH 0.4 experimental custom plugin index) | Yes, after enabling it | Enable **Plugins → Experimental → Custom plugin index**, open **Discover → Add index source**, and add the index URL below. |
+| **Community dshmarket** | Not yet | Listing PR is submitted; it appears after repository-age gate + maintainer merge. |
+| **Host terminal CLI** | Yes | `dsh plugin --profile web add <tarball URL or Git URL>`. |
+
+> **DSHM version on DSH 0.4:** use DSHM host plugin **0.9.24** (or at least 0.9.22; 0.9.22 restored DSH 0.4 file preview, 0.9.23 added DSH `0.4.0-rc.2` to its support window). DSHM `0.9.19` predates the DSH 0.4 fixes. The Android App and the host plugin are versioned independently.
+>
+> **Tablet steps (recommended):** update the host's `dsh-mobile` plugin to 0.9.24, open the paired DSH page in DSHM, go to **Plugins → Add plugin**, paste the tarball URL, confirm. Because the plugin is installed on the host, the tablet gets it through the same host profile; no APK update is needed for Dev Memory itself.
 
 ### From a GitHub Release (prebuilt tarball)
 
 ```sh
-dsh plugin --profile web add https://github.com/JINLUOSHIJIN/dsh-dev-memory/releases/download/v1.1.0/dsh-dev-memory-1.1.0.tgz
+dsh plugin --profile web add https://github.com/JINLUOSHIJIN/dsh-dev-memory/releases/download/v1.2.0/dsh-dev-memory-1.2.0.tgz
 ```
 
 ### From source
 
 ```sh
-dsh plugin --profile web add github:JINLUOSHIJIN/dsh-dev-memory#v1.1.0
+dsh plugin --profile web add github:JINLUOSHIJIN/dsh-dev-memory#v1.2.0
 ```
 
-Restart DSH if the profile does not hot-reload. The bundle registers itself as `dev-memory`.
+### DSH 0.4 built-in Discover: custom plugin index
+
+DSH 0.4 can read a format-1 plugin index. This repository publishes one at the repository root (`index.json`, version 1.2.0, Git source pinned to a commit):
+
+- Index URL (jsDelivr): `https://cdn.jsdelivr.net/gh/JINLUOSHIJIN/dsh-dev-memory@main/index.json`
+- Fallback raw URL: `https://raw.githubusercontent.com/JINLUOSHIJIN/dsh-dev-memory/main/index.json`
+- Or add the Git index source `git+https://github.com/JINLUOSHIJIN/dsh-dev-memory.git` (DSH reads `index.json` at the repository root).
+
+Enable **Plugins → Experimental → Custom plugin index**, then **Plugins → Discover → Add index source** and enter one of the URLs above. Select **研发记忆 / Dev Memory** and install. This channel is independent of the community market listing.
+
+Restart DSH (or follow the host's reload prompt) if the profile does not hot-reload. The bundle registers itself as `dev-memory`.
 
 ### Uninstall
 
