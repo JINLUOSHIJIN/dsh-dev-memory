@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dev memory",
+    "description": "Cross-session, cross-workspace development memory: global preferences and project facts are injected in layers; conversations are distilled, repeated lessons fused, and project growth rings rebuilt automatically for later recall. Open Dev memory in the sidebar to view, edit, pin or forget memories, confirm auto-learned candidates, search the transcript archive, and preview the injected snapshot. Data stays locally in $DSH_HOME/dev-memory."
+  }
+}

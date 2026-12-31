@@ -1,0 +1,9 @@
+# Registers the "研发记忆 / Dev Memory" bundle for the active DSH profile.
+# The plugin stores its data under $DSH_HOME/dev-memory and never writes project files.
+- insert:
+    - id: dev-memory
+      name: 'dsh-dev-memory'
+      config:
+        archive:
+          # Add workspace root paths you do not want archived or injected here.
+          excludeWorkspaces: []
