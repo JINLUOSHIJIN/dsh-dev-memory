@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "title": {
+    "en": "JINLUOSHIJIN · Dev Memory",
+    "zh": "JINLUOSHIJIN · 研发记忆"
+  },
+  "description": {
+    "en": "Format-1 plugin index for Dev Memory (dsh-dev-memory).",
+    "zh": "研发记忆（dsh-dev-memory）的 format-1 插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "zh": "记忆"
+        }
+      }
+    },
+    "labels": {
+      "auto-learning": {
+        "title": {
+          "en": "Auto-learning",
+          "zh": "自动学习"
+        }
+      },
+      "dreaming": {
+        "title": {
+          "en": "Dreaming",
+          "zh": "Dreaming 整理"
+        }
+      },
+      "provenance": {
+        "title": {
+          "en": "Provenance",
+          "zh": "来源溯源"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-dev-memory",
+      "title": {
+        "en": "Dev Memory",
+        "zh": "研发记忆"
+      },
+      "description": {
+        "en": "Workspace-aware, self-learning development memory for DeepSeek Harness with layered injection, Dreaming consolidation, provenance, correction controls, and offline auto-learning.",
+        "zh": "面向 DeepSeek Harness 的工作区自学习研发记忆：分层注入、Dreaming 深度整理、来源溯源、更正与遗忘控制，以及离线自动学习。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8IS0tIExheWVyZWQgbWVtb3J5IGNhcmRzOiB0aHJlZSBzdGFja2VkIGluZGV4IGNhcmRzIHdpdGggYSBzbWFsbCBpbnNpZ2h0IHNwYXJrLiAtLT4KICA8cmVjdCB4PSI5LjUiIHk9IjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIxNC41IiByeD0iNC4yIiBmaWxsPSIjMjc1MzZkIi8+CiAgPHJlY3QgeD0iNy4yIiB5PSI5LjIiIHdpZHRoPSIyMi44IiBoZWlnaHQ9IjE1IiByeD0iNC4yIiBmaWxsPSIjMzE3Nzg0Ii8+CiAgPHJlY3QgeD0iNSIgeT0iMTMuNSIgd2lkdGg9IjIzLjUiIGhlaWdodD0iMTcuNSIgcng9IjQuNCIgZmlsbD0iIzNkOTVhMCIgc3Ryb2tlPSIjMWQ1MTU4IiBzdHJva2Utd2lkdGg9IjEuMTUiLz4KICA8cGF0aCBkPSJNMTAgMTkuNGgxMy4yIiBzdHJva2U9IiNmN2VmZGYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTEwIDIzLjJoOC42IiBzdHJva2U9IiNmN2VmZGYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuODIiLz4KICA8cGF0aCBkPSJNMTAgMjdoMTAuOCIgc3Ryb2tlPSIjZjdlZmRmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjYyIi8+CiAgPHBhdGggZD0iTTI3LjQgNC4ybDEuMDUgMi42OCAyLjY4IDEuMDUtMi42OCAxLjA1LTEuMDUgMi42OC0xLjA1LTIuNjgtMi42OC0xLjA1IDIuNjgtMS4wNSAxLjA1LTIuNjh6IiBmaWxsPSIjZjNjNTZiIiBzdHJva2U9IiNmZmY3ZTgiIHN0cm9rZS13aWR0aD0iLjciLz4KPC9zdmc+Cg==",
+      "author": "JINLUOSHIJIN",
+      "homepage": "https://github.com/JINLUOSHIJIN/dsh-dev-memory#readme",
+      "repository": {
+        "url": "https://github.com/JINLUOSHIJIN/dsh-dev-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "memory",
+          "agent-memory",
+          "dreaming",
+          "developer-memory"
+        ],
+        "labels": [
+          "auto-learning",
+          "dreaming",
+          "provenance"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1798718441,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/JINLUOSHIJIN/dsh-dev-memory",
+            "commit": "61cd6da713d789554ede368ff6a4fc24361cbb5e"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
