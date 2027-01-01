@@ -1,5 +1,7 @@
 # 研发记忆 · Dev Memory
 
+> **1.3.0 compatibility update (2027-01-01)**: `engines.dsh` is now `^0.3.0-rc.1 || ^0.4.0-rc.1 || ^0.4.1-alpha.1` — DSH 0.3.0-rc.1 through stable 0.3.x, and DSH 0.4.0-rc.1 through 0.4.1-alpha.1 plus later stable 0.4.x. The 1.2.0 baseline was runtime-verified on DSH 0.3.0-rc.4 and 0.4.0-rc.1. The broader range extends the declaration and keeps the existing test suite green; it does not imply every intermediate release was individually runtime-tested.
+
 Workspace-aware, self-learning development memory for **DeepSeek Harness (DSH)**.
 
 Dev Memory does not dump chat history into the context window. It turns development conversations into typed, auditable memory cards, injects a small layered snapshot into each new session, and recalls older cards or transcript excerpts on demand.
@@ -32,7 +34,7 @@ Dev Memory does not dump chat history into the context window. It turns developm
 
 ## Install
 
-Requirements: DSH `^0.3.0-rc.4 || ^0.4.0-rc.1` (tested on `0.3.0-rc.4` and `0.4.0-rc.1`), Node.js ≥ 24 (DSH 0.4 requires Node `^24.22.3`). No native modules, no build step.
+Requirements: DSH `^0.3.0-rc.1 || ^0.4.0-rc.1 || ^0.4.1-alpha.1` (the 1.2.0 baseline was tested on 0.3.0-rc.4 and 0.4.0-rc.1; the wider range extends the declaration), Node.js ≥ 24 (DSH 0.4 requires Node `^24.22.3`). No native modules, no build step.
 
 ### DSHM tablet: which install channels actually work
 
