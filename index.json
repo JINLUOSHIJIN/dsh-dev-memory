@@ -75,6 +75,18 @@
       },
       "versions": [
         {
+          "version": "1.3.0",
+          "publishTimestamp": 1798776204,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/JINLUOSHIJIN/dsh-dev-memory",
+            "commit": "93a5c6290f0a7c62828f45d0bcf5ddc9f588b344"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1 || ^0.4.1-alpha.1"
+          }
+        },
+        {
           "version": "1.2.0",
           "publishTimestamp": 1798718441,
           "source": {
